@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Online English support for Moroccan collège and lycée students (1AC to 2ème Bac) at 99 DHS/month with Teacher Bouchra." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Bouchra's English Academy | Online English Support in Morocco" property="og:title"/>
+<meta content="One clear plan at 99 DHS/month covering all levels from 1AC to 2ème Bac. Payment starts after registration is confirmed." property="og:description"/>
+<meta content="en_US" property="og:locale"/>
+<title>Bouchra's English Academy | Online English Support in Morocco</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0F2544',
+              800: '#163560',
+              700: '#1E467D',
+            },
+            skysoft: {
+              100: '#EBF5FC',
+              200: '#CBE5F8',
+              400: '#78B9E8',
+              500: '#569CD6',
+            },
+            roseaccent: {
+              100: '#FDECEF',
+              400: '#F59EAE',
+              500: '#F28B9C',
+            },
+            honey: {
+              100: '#FEF6E4',
+              400: '#F6C663',
+              500: '#F4B942',
+            },
+            cream: '#FAF9F6',
+          },
+          boxShadow: {
+            soft: '0 10px 30px -5px rgba(15, 37, 68, 0.08)',
+            card: '0 18px 40px -10px rgba(15, 37, 68, 0.12)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+.level-card {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .level-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 38px -12px rgba(15, 37, 68, 0.15);
+    }
+    .bilingual-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .bilingual-stack .ar-line {
+      direction: rtl;
+      unicode-bidi: isolate;
+      text-align: inherit;
+    }
+  </style>
+
+</head>
+<body class="bg-cream text-navy-900 font-sans antialiased selection:bg-skysoft-200 selection:text-navy-900 overflow-x-hidden">
+<header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-navy-900/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<a class="flex items-center gap-3 group focus:outline-none" href="#top">
+<div class="w-12 h-12 rounded-full bg-navy-900 p-1 shadow-md flex items-center justify-center ring-2 ring-skysoft-400/50 group-hover:scale-105 transition-transform">
+<svg aria-label="Bouchra's English Academy Logo" class="w-full h-full" fill="none" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<circle cx="50" cy="50" fill="#163560" r="46" stroke="#A8D5F2" stroke-width="3"></circle>
+<path d="M68 23L82 28L68 33L54 28L68 23Z" fill="#569CD6"></path>
+<path d="M60 30V35C60 37 64 39 68 39C72 39 76 37 76 35V30" fill="#0F2544"></path>
+<path d="M80 28.5V36" stroke="#F4B942" stroke-linecap="round" stroke-width="2"></path>
+<rect fill="#A8D5F2" height="12" rx="6" width="18" x="17" y="34"></rect>
+<circle cx="22" cy="40" fill="#0F2544" r="1.3"></circle>
+<circle cx="26" cy="40" fill="#0F2544" r="1.3"></circle>
+<circle cx="30" cy="40" fill="#0F2544" r="1.3"></circle>
+<rect fill="#F28B9C" height="10" rx="5" width="15" x="24" y="43"></rect>
+<path d="M35 68C35 55 41 49 50 49C59 49 65 55 65 68" fill="#569CD6"></path>
+<ellipse cx="50" cy="39" fill="#78B9E8" rx="12" ry="14"></ellipse>
+<ellipse cx="50" cy="39" fill="#FAD7C3" rx="8.5" ry="10.5"></ellipse>
+<circle cx="47" cy="38" fill="#0F2544" r="1.3"></circle>
+<circle cx="53" cy="38" fill="#0F2544" r="1.3"></circle>
+<path d="M47.5 42.5C49 44 51 44 52.5 42.5" stroke="#0F2544" stroke-linecap="round" stroke-width="1.5"></path>
+<path d="M27 57L49 60L47 75L25 72L27 57Z" fill="#EBF5FC" stroke="#0F2544" stroke-width="1.5"></path>
+<circle cx="37" cy="66" fill="#569CD6" r="2.2"></circle>
+<path d="M47 75L64 72" stroke="#A8D5F2" stroke-linecap="round" stroke-width="3"></path>
+<path d="M58 73C62 71 66 71 69 73C72 71 76 71 80 73V80C76 78 72 78 69 80C66 78 62 78 58 80V73Z" fill="#FAF9F6" stroke="#F28B9C" stroke-width="1.5"></path>
+<circle cx="38" cy="24" fill="#F4B942" r="1.6"></circle>
+<circle cx="78" cy="52" fill="#F4B942" r="1.6"></circle>
+</svg>
+</div>
+<div>
+<span class="block font-display font-extrabold text-lg sm:text-xl tracking-tight text-navy-900 leading-none">BOUCHRA’S</span>
+<span class="block text-[11px] sm:text-xs font-bold tracking-[0.18em] text-skysoft-500 uppercase mt-0.5">English Academy</span>
+</div>
+</a>
+<nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-navy-900/80">
+<a class="hover:text-skysoft-500 transition-colors" href="#about">About Bouchra</a>
+<a class="hover:text-skysoft-500 transition-colors" href="#levels">Levels</a>
+<a class="hover:text-skysoft-500 transition-colors" href="#pricing">Plan (99 DH)</a>
+<a class="hover:text-skysoft-500 transition-colors" href="#test">Test Your English</a>
+<a class="hover:text-skysoft-500 transition-colors" href="#faq">FAQ</a>
+<a class="hover:text-skysoft-500 transition-colors" href="#contact">WhatsApp</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white text-sm font-bold px-4 sm:px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all cursor-pointer" onclick="openEnrollModal('')" type="button">
+<span>Join Now</span>
+<svg class="w-4 h-4 text-honey-400" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M13 7l5 5m0 0l-5 5m5-5H6" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<button aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-white border border-navy-900/10 text-navy-900 hover:bg-skysoft-100 transition-colors" id="mobile-menu-btn" type="button">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+<path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hidden lg:hidden pb-4 pt-2 border-t border-navy-900/10 space-y-2" id="mobile-menu">
+<a class="block px-3 py-2 rounded-xl text-sm font-semibold text-navy-900 hover:bg-skysoft-100" href="#about">About Teacher Bouchra</a>
+<a class="block px-3 py-2 rounded-xl text-sm font-semibold text-navy-900 hover:bg-skysoft-100" href="#levels">School Levels</a>
+<a class="block px-3 py-2 rounded-xl text-sm font-semibold text-navy-900 hover:bg-skysoft-100" href="#pricing">Plan (99 DH / month)</a>
+<a class="block px-3 py-2 rounded-xl text-sm font-semibold text-navy-900 hover:bg-skysoft-100" href="#test">Test Your English</a>
+<a class="block px-3 py-2 rounded-xl text-sm font-semibold text-navy-900 hover:bg-skysoft-100" href="#how-it-works">How It Works</a>
+<a class="block px-3 py-2 rounded-xl text-sm font-semibold text-navy-900 hover:bg-skysoft-100" href="#faq">FAQ</a>
+<a class="block px-3 py-2 rounded-xl text-sm font-semibold text-navy-900 hover:bg-skysoft-100" href="#contact">Contact (WhatsApp)</a>
+</div>
+</div>
+</header>
+
+<section class="relative pt-10 pb-16 sm:pt-14 sm:pb-24 overflow-hidden" id="top">
+<div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-skysoft-200/40 blur-3xl pointer-events-none"></div>
+<div class="absolute top-40 -left-24 w-80 h-80 rounded-full bg-roseaccent-100/70 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+<div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+<div class="inline-flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-2.5 bg-roseaccent-100 border-2 border-roseaccent-500 px-4 py-2.5 rounded-2xl sm:rounded-full shadow-sm">
+<span class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold text-navy-900">
+<span class="w-2.5 h-2.5 rounded-full bg-roseaccent-500 animate-pulse"></span>
+<span>Limited Seats Only (Small Groups)</span>
+</span>
+<span class="text-xs sm:text-sm font-extrabold text-navy-900" dir="rtl" lang="ary">المقاعد محدودة بزاف، احجز بلاصتك دابا</span>
+</div>
+<div class="bilingual-stack">
+<h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] text-navy-900 leading-[1.12] tracking-tight">
+  Turn English Into Your <span class="text-skysoft-500">Strongest Advantage</span>
+</h1>
+<p dir="rtl" lang="ary" class="ar-line font-display font-bold text-lg sm:text-2xl text-navy-800 leading-snug">
+  رد الإنجليزية نقطة القوة ديالك فالقراية، الفروض، والامتحانات
+</p>
+</div>
+<div class="bilingual-stack max-w-2xl mx-auto lg:mx-0">
+<p class="text-base sm:text-lg text-navy-900/80 leading-relaxed">
+  Step-by-step online classes with <strong>Teacher Bouchra</strong> (ENS graduate) for Moroccan students from <strong>1AC to 2ème Bac</strong>, with clear explanations, practical PDFs, and real confidence.
+</p>
+<p dir="rtl" lang="ary" class="ar-line text-sm sm:text-base text-navy-900/80 leading-relaxed">
+  حصص مباشرة مع الأستاذة بشرى (خريجة ENS) لتلاميذ الإعدادي والثانوي: شرح واضح، ملخصات PDF، وتحضير عملي بلا تعقيد.
+</p>
+</div>
+
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1 text-left">
+<div class="bg-white rounded-2xl p-3.5 border border-navy-900/10 shadow-soft">
+<div class="font-display font-extrabold text-xl text-navy-900 leading-tight">99 MAD</div>
+<div class="text-[11px] font-bold text-navy-900/65 mt-0.5">Per student / month</div>
+</div>
+<div class="bg-white rounded-2xl p-3.5 border border-skysoft-400/50 shadow-soft">
+<div class="font-display font-extrabold text-xl text-skysoft-500 leading-tight">100% Maroc</div>
+<div class="text-[11px] font-bold text-navy-900/65 mt-0.5">Bilingual support</div>
+</div>
+<div class="bg-white rounded-2xl p-3.5 border border-honey-400/70 shadow-soft">
+<div class="font-display font-extrabold text-sm sm:text-base text-navy-900 leading-snug">Step-by-Step</div>
+<div class="text-[11px] font-bold text-navy-900/65 mt-0.5">Help when needed</div>
+</div>
+<div class="bg-navy-900 text-white rounded-2xl p-3.5 border border-navy-800 shadow-soft">
+<div class="font-display font-extrabold text-xl text-honey-400 leading-tight">Live Online</div>
+<div class="text-[11px] font-semibold text-skysoft-200 mt-0.5">Meet & Zoom</div>
+</div>
+</div>
+
+<div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-1">
+<span class="px-3 py-1.5 rounded-xl bg-skysoft-100 text-navy-900 text-xs font-bold border border-skysoft-200">1AC / 7ème</span>
+<span class="px-3 py-1.5 rounded-xl bg-skysoft-100 text-navy-900 text-xs font-bold border border-skysoft-200">2AC / 8ème</span>
+<span class="px-3 py-1.5 rounded-xl bg-skysoft-100 text-navy-900 text-xs font-bold border border-skysoft-200">3AC / 9ème</span>
+<span class="px-3 py-1.5 rounded-xl bg-roseaccent-100 text-navy-900 text-xs font-bold border border-roseaccent-400/40">Tronc Commun</span>
+<span class="px-3 py-1.5 rounded-xl bg-roseaccent-100 text-navy-900 text-xs font-bold border border-roseaccent-400/40">1ère Bac</span>
+<span class="px-3 py-1.5 rounded-xl bg-honey-100 text-navy-900 text-xs font-bold border border-honey-400">2ème Bac</span>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-navy-900 hover:bg-navy-800 text-white font-bold text-base px-7 py-4 rounded-2xl shadow-card hover:-translate-y-0.5 transition-all cursor-pointer" onclick="openEnrollModal('')" type="button">
+<span>Reserve Your Spot</span>
+<svg class="w-5 h-5 text-honey-400" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24">
+<path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</button>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-skysoft-100 text-navy-900 font-bold text-base px-6 py-4 rounded-2xl border border-navy-900/15 shadow-sm transition-colors" href="#test">
+<span>Try the Quick English Test</span>
+</a>
+</div>
+</div>
+
+<div class="lg:col-span-5">
+<div class="relative bg-navy-900 rounded-[2rem] p-6 sm:p-8 text-white shadow-card border-4 border-skysoft-400/30">
+<div class="absolute -top-5 -right-3 sm:-right-5 bg-honey-500 text-navy-900 font-display font-extrabold px-5 py-2.5 rounded-2xl shadow-lg rotate-3 border-2 border-white">
+<span class="text-xs uppercase tracking-wider block leading-none">All Levels</span>
+<span class="text-xl sm:text-2xl">99 DHS / mo</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-40 h-40 sm:w-48 sm:h-48 rounded-full bg-navy-800 border-4 border-skysoft-400 p-2 shadow-inner mb-5 flex items-center justify-center">
+<svg aria-label="Teacher Bouchra Illustration" class="w-full h-full" fill="none" role="img" viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle cx="100" cy="100" fill="#1E467D" r="94"></circle>
+<path d="M26 118C18 106 18 90 26 78C32 90 32 106 26 118Z" fill="#78B9E8" opacity="0.75"></path>
+<path d="M174 118C182 106 182 90 174 78C168 90 168 106 174 118Z" fill="#78B9E8" opacity="0.75"></path>
+<path d="M142 36L168 46L142 56L116 46L142 36Z" fill="#0F2544" stroke="#A8D5F2" stroke-width="2"></path>
+<path d="M126 50V60C126 64 133 67 142 67C151 67 158 64 158 60V50" fill="#163560" stroke="#A8D5F2" stroke-width="2"></path>
+<path d="M164 48V63" stroke="#F4B942" stroke-linecap="round" stroke-width="3"></path>
+<circle cx="164" cy="64" fill="#F4B942" r="3"></circle>
+<g transform="rotate(-12 52 54)">
+<path d="M32 44C40 40 47 41 52 45C57 41 64 40 72 44V62C64 58 57 59 52 63C47 59 40 58 32 62V44Z" fill="#FAF9F6" stroke="#0F2544" stroke-width="2.5"></path>
+<line stroke="#569CD6" stroke-width="2" x1="52" x2="52" y1="45" y2="63"></line>
+</g>
+<rect fill="#A8D5F2" height="22" rx="11" stroke="#0F2544" stroke-width="2" width="34" x="28" y="76"></rect>
+<circle cx="39" cy="87" fill="#0F2544" r="2.2"></circle>
+<circle cx="45" cy="87" fill="#0F2544" r="2.2"></circle>
+<circle cx="51" cy="87" fill="#0F2544" r="2.2"></circle>
+<rect fill="#F28B9C" height="18" rx="9" stroke="#0F2544" stroke-width="2" width="28" x="44" y="92"></rect>
+<path d="M68 144C68 118 81 106 100 106C119 106 132 118 132 144" fill="#569CD6" stroke="#0F2544" stroke-width="2.5"></path>
+<path d="M76 82C76 62 86 50 100 50C114 50 124 62 124 82C124 98 118 114 106 122L94 122C82 114 76 98 76 82Z" fill="#78B9E8" stroke="#0F2544" stroke-width="2.5"></path>
+<path d="M84 74C84 62 91 55 100 55C109 55 116 62 116 74" fill="#FAF9F6"></path>
+<ellipse cx="100" cy="81" fill="#FAD7C3" rx="16" ry="19" stroke="#0F2544" stroke-width="2"></ellipse>
+<path d="M91 74C93 72.5 96 72.5 97 74" stroke="#0F2544" stroke-linecap="round" stroke-width="2"></path>
+<path d="M103 74C104 72.5 107 72.5 109 74" stroke="#0F2544" stroke-linecap="round" stroke-width="2"></path>
+<circle cx="94" cy="79" fill="#0F2544" r="2.2"></circle>
+<circle cx="106" cy="79" fill="#0F2544" r="2.2"></circle>
+<circle cx="90" cy="84" fill="#F28B9C" opacity="0.65" r="2.5"></circle>
+<circle cx="110" cy="84" fill="#F28B9C" opacity="0.65" r="2.5"></circle>
+<path d="M95 87.5C98 90.5 102 90.5 105 87.5" stroke="#0F2544" stroke-linecap="round" stroke-width="2.2"></path>
+<path d="M68 122L54 110C51 108 48 110 49 113L58 128L68 132" fill="#FAD7C3" stroke="#0F2544" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M52 126L94 131L90 162L48 157L52 126Z" fill="#EBF5FC" stroke="#0F2544" stroke-linejoin="round" stroke-width="2.5"></path>
+<circle cx="71" cy="144" fill="#569CD6" r="4.5"></circle>
+<path d="M90 162L122 156" stroke="#A8D5F2" stroke-linecap="round" stroke-width="4.5"></path>
+<path d="M114 156C122 152 129 152 135 156C141 152 148 152 156 156V168C148 164 141 164 135 168C129 164 122 164 114 168V156Z" fill="#FAF9F6" stroke="#F28B9C" stroke-width="2.2"></path>
+<rect fill="#FAF9F6" height="15" rx="3" stroke="#0F2544" stroke-width="2" width="14" x="148" y="136"></rect>
+<path d="M84 36L86 40L90 42L86 44L84 48L82 44L78 42L82 40L84 36Z" fill="#F4B942"></path>
+<path d="M162 96L163.5 99L166.5 100.5L163.5 102L162 105L160.5 102L157.5 100.5L160.5 99L162 96Z" fill="#F4B942"></path>
+</svg>
+</div>
+<div class="mt-2 w-full bg-navy-800/90 rounded-2xl p-4 border border-white/10 text-left space-y-2.5">
+<div class="flex items-center justify-between gap-2 text-xs font-semibold text-skysoft-200">
+<span>New Groups</span>
+<span class="bg-roseaccent-500 text-navy-900 font-extrabold px-2.5 py-0.5 rounded-full">Seats Limited</span>
+</div>
+<div class="bilingual-stack">
+<p class="text-sm text-white/90 leading-snug">
+  Live classes on Google Meet / Zoom, clear PDF summaries, and step-by-step support.
+</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-skysoft-200 leading-relaxed">
+  حصص مباشرة فـ Google Meet ولا Zoom، ملخصات PDF، ومواكبة مستمرة.
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-16 sm:py-24 bg-white border-y border-navy-900/10" id="about">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="relative bg-gradient-to-br from-cream via-white to-skysoft-100/70 rounded-[2.25rem] p-7 sm:p-12 border border-navy-900/10 shadow-card overflow-hidden">
+<div class="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-honey-100/80 blur-3xl pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-9 lg:gap-10 items-start relative">
+
+<div class="lg:col-span-4 bg-navy-900 text-white rounded-[1.75rem] p-7 text-center shadow-lg border border-skysoft-400/30 space-y-4">
+<div class="w-28 h-28 mx-auto rounded-full bg-navy-800 text-honey-400 font-display font-extrabold text-4xl flex items-center justify-center border-4 border-honey-400 shadow-inner">B</div>
+<div>
+<span class="inline-block px-3 py-1 rounded-full bg-skysoft-500/20 text-skysoft-200 text-[11px] font-extrabold uppercase tracking-wider mb-2">ENS Graduate</span>
+<h3 class="font-display font-extrabold text-2xl text-white">Teacher Bouchra</h3>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-skysoft-200 mt-1">خريجة المدرسة العليا للأساتذة</p>
+</div>
+<div class="pt-3 border-t border-white/10 space-y-2 text-xs text-left">
+<div class="flex items-center justify-between bg-navy-800/80 px-3.5 py-2.5 rounded-xl">
+<span class="text-skysoft-200">Languages</span>
+<span class="font-bold text-honey-400">English & Darija</span>
+</div>
+<div class="flex items-center justify-between bg-navy-800/80 px-3.5 py-2.5 rounded-xl">
+<span class="text-skysoft-200">Class Size</span>
+<span class="font-bold text-white">Small Groups</span>
+</div>
+<div class="flex items-center justify-between bg-navy-800/80 px-3.5 py-2.5 rounded-xl">
+<span class="text-skysoft-200">Focus</span>
+<span class="font-bold text-roseaccent-400">Exams & Fluency</span>
+</div>
+</div>
+</div>
+
+<div class="lg:col-span-8 space-y-6">
+<div class="space-y-3">
+<span class="inline-block px-3.5 py-1 rounded-full bg-honey-100 text-navy-900 border border-honey-400/60 text-xs font-extrabold uppercase tracking-wider">About Your Teacher</span>
+<div class="bilingual-stack">
+<h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900 leading-tight">
+  Meet Teacher Bouchra
+</h2>
+<p dir="rtl" lang="ary" class="ar-line font-bold text-base sm:text-xl text-navy-800">
+  تعرف على الأستاذة بشرى وطريقتها فالتدريس
+</p>
+</div>
+<div class="bilingual-stack">
+<p class="text-sm sm:text-base text-navy-900/80 leading-relaxed">
+  I am a graduate of the <strong>École Normale Supérieure (ENS)</strong>, dedicated to helping Moroccan students move past fear, confusion, and memorization. Every concept is taught clearly with <strong>Darija and English together</strong> so nothing stays vague.
+</p>
+<p dir="rtl" lang="ary" class="ar-line text-sm sm:text-base text-navy-900/90 leading-relaxed bg-white/90 p-4 sm:p-5 rounded-2xl border border-navy-900/10 shadow-sm">
+  أنا بشرى، خريجة <strong>المدرسة العليا للأساتذة</strong>. هدفي ماشي غير نعطيك قواعد مكتوبة، ولكن نخليك تفهم الإنجليزية من الجذور، بثقة وبلا خوف من الغلط. كنشرح <strong>بالدارجة وبالإنجليزية</strong> باش كل قاعدة توصل ليك واضحة وبسيطة.
+</p>
+</div>
+</div>
+
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="bg-white rounded-2xl p-4 border border-navy-900/10 shadow-soft space-y-1.5">
+<span class="inline-flex w-8 h-8 rounded-lg bg-skysoft-100 text-navy-900 font-display font-extrabold items-center justify-center text-sm">01</span>
+<h3 class="font-bold text-navy-900 text-sm">Bilingual Clarity</h3>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/75 leading-relaxed">شرح مبسط بالدارجة وبالإنجليزية باش تفهم الفكرة عاد تحفظها.</p>
+</div>
+<div class="bg-white rounded-2xl p-4 border border-navy-900/10 shadow-soft space-y-1.5">
+<span class="inline-flex w-8 h-8 rounded-lg bg-roseaccent-100 text-navy-900 font-display font-extrabold items-center justify-center text-sm">02</span>
+<h3 class="font-bold text-navy-900 text-sm">Real Exam Practice</h3>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/75 leading-relaxed">تطبيق مباشر على الفروض، الجهوي والوطني مع تصحيح منهجي.</p>
+</div>
+<div class="bg-white rounded-2xl p-4 border border-navy-900/10 shadow-soft space-y-1.5">
+<span class="inline-flex w-8 h-8 rounded-lg bg-honey-100 text-navy-900 font-display font-extrabold items-center justify-center text-sm">03</span>
+<h3 class="font-bold text-navy-900 text-sm">Safe Space & Follow-Up</h3>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/75 leading-relaxed">مجموعات صغيرة ومواكبة حقيقية باش تسول بلا حشمة.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-16 sm:py-24 bg-cream" id="levels">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto space-y-2 mb-10">
+<div class="bilingual-stack items-center">
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900">
+  Every Level from <span class="text-skysoft-500">1AC (7ème)</span> to <span class="text-roseaccent-500">2ème Bac</span>
+</h2>
+<p dir="rtl" lang="ary" class="ar-line font-semibold text-base sm:text-xl text-navy-800/90">
+  كاع المستويات من الأولى إعدادي حتى الثانية باك
+</p>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-10" role="tablist">
+<button class="level-tab active-tab px-5 py-2.5 rounded-full text-sm font-bold transition-all cursor-pointer bg-navy-900 text-white shadow-sm" data-filter="all" onclick="filterLevels('all')" type="button">All Levels</button>
+<button class="level-tab px-5 py-2.5 rounded-full text-sm font-bold transition-all cursor-pointer bg-white text-navy-900 border border-navy-900/15 hover:bg-skysoft-100" data-filter="college" onclick="filterLevels('college')" type="button">Collège (1AC, 2AC, 3AC)</button>
+<button class="level-tab px-5 py-2.5 rounded-full text-sm font-bold transition-all cursor-pointer bg-white text-navy-900 border border-navy-900/15 hover:bg-roseaccent-100" data-filter="lycee" onclick="filterLevels('lycee')" type="button">Lycée (TC, 1Bac, 2Bac)</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="levels-grid">
+<article class="level-card bg-white rounded-3xl p-6 border border-navy-900/10 shadow-soft flex flex-col justify-between" data-cycle="college">
+<div>
+<span class="px-3 py-1 rounded-full bg-skysoft-200 text-navy-900 text-xs font-extrabold">Collège, 1AC (7ème)</span>
+<h3 class="font-display font-extrabold text-xl text-navy-900 mt-3 mb-2">1ère Année Collège</h3>
+<div class="bilingual-stack mb-4">
+<p class="text-sm text-navy-900/75">Basics, <em>to be</em>, <em>have got</em>, Present Simple/Continuous and guided short paragraphs.</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/80">الأساسيات، قواعد البداية، وفقرات قصيرة.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-navy-900/10 flex items-center justify-between">
+<span class="font-display font-extrabold text-navy-900">99 DHS <span class="text-xs font-normal text-navy-900/60">/month</span></span>
+<button class="text-sm font-bold text-skysoft-500 cursor-pointer" onclick="openEnrollModal('1AC (7ème Collège)')" type="button">Enroll 1AC</button>
+</div>
+</article>
+<article class="level-card bg-white rounded-3xl p-6 border border-navy-900/10 shadow-soft flex flex-col justify-between" data-cycle="college">
+<div>
+<span class="px-3 py-1 rounded-full bg-skysoft-200 text-navy-900 text-xs font-extrabold">Collège, 2AC (8ème)</span>
+<h3 class="font-display font-extrabold text-xl text-navy-900 mt-3 mb-2">2ème Année Collège</h3>
+<div class="bilingual-stack mb-4">
+<p class="text-sm text-navy-900/75">Past Simple, comparatives, modals, reading and <em>contrôles</em> prep.</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/80">الماضي، المقارنة، فهم النصوص والفروض.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-navy-900/10 flex items-center justify-between">
+<span class="font-display font-extrabold text-navy-900">99 DHS <span class="text-xs font-normal text-navy-900/60">/month</span></span>
+<button class="text-sm font-bold text-skysoft-500 cursor-pointer" onclick="openEnrollModal('2AC (8ème Collège)')" type="button">Enroll 2AC</button>
+</div>
+</article>
+<article class="level-card bg-white rounded-3xl p-6 border border-navy-900/10 shadow-soft flex flex-col justify-between" data-cycle="college">
+<div>
+<span class="px-3 py-1 rounded-full bg-skysoft-200 text-navy-900 text-xs font-extrabold">Collège, 3AC (9ème)</span>
+<h3 class="font-display font-extrabold text-xl text-navy-900 mt-3 mb-2">3ème Année Collège</h3>
+<div class="bilingual-stack mb-4">
+<p class="text-sm text-navy-900/75"><em>Focus</em> units, Future, Present Perfect, emails, narratives and Regional prep.</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/80">وحدات Focus، المستقبل، الكتابة والتحضير للجهوي.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-navy-900/10 flex items-center justify-between">
+<span class="font-display font-extrabold text-navy-900">99 DHS <span class="text-xs font-normal text-navy-900/60">/month</span></span>
+<button class="text-sm font-bold text-skysoft-500 cursor-pointer" onclick="openEnrollModal('3AC (9ème Collège)')" type="button">Enroll 3AC</button>
+</div>
+</article>
+<article class="level-card bg-white rounded-3xl p-6 border border-navy-900/10 shadow-soft flex flex-col justify-between" data-cycle="lycee">
+<div>
+<span class="px-3 py-1 rounded-full bg-roseaccent-100 text-navy-900 text-xs font-extrabold">Lycée, Tronc Commun</span>
+<h3 class="font-display font-extrabold text-xl text-navy-900 mt-3 mb-2">Tronc Commun (Sci & Lettres)</h3>
+<div class="bilingual-stack mb-4">
+<p class="text-sm text-navy-900/75">Tenses review, Conditionals 0 & 1, Passive and linking words.</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/80">مراجعة الأزمنة، الشرط، والمبني للمجهول.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-navy-900/10 flex items-center justify-between">
+<span class="font-display font-extrabold text-navy-900">99 DHS <span class="text-xs font-normal text-navy-900/60">/month</span></span>
+<button class="text-sm font-bold text-roseaccent-500 cursor-pointer" onclick="openEnrollModal('Tronc Commun (Lycée)')" type="button">Enroll TC</button>
+</div>
+</article>
+<article class="level-card bg-white rounded-3xl p-6 border border-navy-900/10 shadow-soft flex flex-col justify-between" data-cycle="lycee">
+<div>
+<span class="px-3 py-1 rounded-full bg-roseaccent-100 text-navy-900 text-xs font-extrabold">Lycée, 1ère Bac</span>
+<h3 class="font-display font-extrabold text-xl text-navy-900 mt-3 mb-2">1ère Année Baccalauréat</h3>
+<div class="bilingual-stack mb-4">
+<p class="text-sm text-navy-900/75">Reported Speech intro, modals, letters and Regional exam prep.</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/80">قواعد الأولى باك والتحضير للجهوي.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-navy-900/10 flex items-center justify-between">
+<span class="font-display font-extrabold text-navy-900">99 DHS <span class="text-xs font-normal text-navy-900/60">/month</span></span>
+<button class="text-sm font-bold text-roseaccent-500 cursor-pointer" onclick="openEnrollModal('1ère Bac (Lycée)')" type="button">Enroll 1Bac</button>
+</div>
+</article>
+<article class="level-card bg-navy-900 text-white rounded-3xl p-6 border-2 border-honey-400 shadow-card flex flex-col justify-between" data-cycle="lycee">
+<div>
+<span class="px-3 py-1 rounded-full bg-honey-500/20 text-honey-400 border border-honey-400/40 text-xs font-extrabold">Lycée, 2ème Bac</span>
+<h3 class="font-display font-extrabold text-xl text-white mt-3 mb-2">2ème Bac (All Streams)</h3>
+<div class="bilingual-stack mb-4">
+<p class="text-sm text-skysoft-200">All 10 units, exam grammar, writing templates and National Exams prep.</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-skysoft-200/90">الوحدات العشرة، نماذج الكتابة، والتحضير للامتحان الوطني.</p>
+</div>
+</div>
+<div class="pt-4 border-t border-white/15 flex items-center justify-between">
+<span class="font-display font-extrabold text-honey-400">99 DHS <span class="text-xs font-normal text-skysoft-200">/month</span></span>
+<button class="text-sm font-bold bg-honey-500 text-navy-900 px-4 py-2 rounded-xl cursor-pointer" onclick="openEnrollModal('2ème Bac (National Exam Prep)')" type="button">Enroll 2Bac</button>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="py-16 sm:py-24 bg-white border-y border-navy-900/10" id="pricing">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto space-y-2 mb-10">
+<div class="bilingual-stack items-center">
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900">One Clear Plan for Every Level</h2>
+<p dir="rtl" lang="ary" class="ar-line text-sm sm:text-base text-navy-900/80 leading-relaxed">
+  ثمن واحد واضح ومناسب للجميع: <strong>99 درهم فالشهر</strong> لجميع المستويات من 1AC حتى لـ 2ème Bac.
+</p>
+</div>
+</div>
+<div class="bg-navy-900 text-white rounded-[2rem] p-8 sm:p-10 border-2 border-honey-400 shadow-card">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-6 border-b border-white/15">
+<div>
+<span class="inline-block bg-honey-500/20 text-honey-400 border border-honey-400/40 text-xs font-extrabold px-3 py-1 rounded-full mb-2">All Levels: 1AC to 2ème Bac</span>
+<h3 class="font-display font-extrabold text-3xl sm:text-4xl text-white">99 DHS <span class="text-base font-semibold text-skysoft-200">/ month</span></h3>
+</div>
+<button class="bg-honey-500 hover:bg-honey-400 text-navy-900 font-display font-extrabold text-base py-3.5 px-7 rounded-2xl shadow-lg transition-all cursor-pointer" onclick="openEnrollModal('')" type="button">Register Now</button>
+</div>
+<ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm text-white/90" dir="rtl" lang="ary">
+<li class="bg-navy-800/80 px-4 py-3 rounded-xl border border-white/10">حصص جماعية مباشرة فـ Google Meet / Zoom</li>
+<li class="bg-navy-800/80 px-4 py-3 rounded-xl border border-white/10">ملخصات PDF واضحة وتمارين تطبيقية</li>
+<li class="bg-navy-800/80 px-4 py-3 rounded-xl border border-white/10">تحضير للفروض، الجهوي (3AC) والوطني (2ème Bac)</li>
+<li class="bg-navy-800/80 px-4 py-3 rounded-xl border border-white/10">مواكبة فاش كيكون عندك مشكل: كنشرحو بالضبط وكنمشيو معاك خطوة بخطوة</li>
+<li class="bg-navy-800/80 px-4 py-3 rounded-xl border border-white/10">الأداء كيكون بعدما يتأكد التسجيل ديالك</li>
+<li class="bg-navy-800/80 px-4 py-3 rounded-xl border border-white/10">مجموعات صغيرة حسب كل مستوى</li>
+</ul>
+<div class="mt-6 bg-roseaccent-500/20 border-2 border-roseaccent-400 rounded-2xl px-5 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+<div class="bilingual-stack">
+<span class="text-sm font-extrabold text-roseaccent-400">Strict Seat Limit: spots are assigned in order of registration</span>
+<span dir="rtl" lang="ary" class="ar-line text-sm font-extrabold text-white">المقاعد محدودة بزاف فكل فوج، والأولوية للي تسجل وتأكد بلاصتو أولاً</span>
+</div>
+<button class="shrink-0 bg-roseaccent-500 hover:bg-roseaccent-400 text-navy-900 font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl cursor-pointer transition-colors" onclick="openEnrollModal('')" type="button">Claim Seat</button>
+</div>
+</div>
+
+<div class="mt-6 bg-honey-100 border-2 border-honey-400 rounded-3xl p-6 sm:p-7 flex flex-col md:flex-row items-center justify-between gap-4 shadow-soft">
+<div class="bilingual-stack text-center md:text-left">
+<span class="inline-block w-fit mx-auto md:mx-0 bg-navy-900 text-honey-400 text-[11px] font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full">Siblings Welcome</span>
+<p class="font-display font-extrabold text-base sm:text-lg text-navy-900">
+  Have brothers or sisters in Collège or Lycée? Each student joins their own grade group for 99 DHS/month.
+</p>
+<p dir="rtl" lang="ary" class="ar-line text-sm font-bold text-navy-900/90">
+  عندك خوتك فالإعدادي ولا الثانوي؟ كل واحد كيدخل للمجموعة ديال المستوى ديالو بـ 99 درهم، دخلو كاملين وتسجلو دابا.
+</p>
+</div>
+<button class="shrink-0 bg-navy-900 hover:bg-navy-800 text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-2xl cursor-pointer transition-colors" onclick="openEnrollModal('')" type="button">Separate group per level</button>
+</div>
+
+<div class="mt-4 bg-skysoft-100 border border-skysoft-400/60 rounded-3xl p-6 sm:p-7 flex flex-col md:flex-row items-center justify-between gap-4 shadow-soft">
+<div class="bilingual-stack text-center md:text-left">
+<span class="inline-block w-fit mx-auto md:mx-0 bg-navy-900 text-skysoft-200 text-[11px] font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full">Why English Matters</span>
+<p class="font-display font-extrabold text-base sm:text-lg text-navy-900">
+  English is not just another school subject: it opens doors to exams, scholarships, careers, and the whole world.
+</p>
+<p dir="rtl" lang="ary" class="ar-line text-sm font-bold text-navy-900/90">
+  الإنجليزية ماشي غير مادة كتدوز فيها الامتحان، هي مفتاح كيحل ليك بيبان القراية، المنح، الخدمة، والعالم كامل.
+</p>
+</div>
+<button class="shrink-0 bg-emerald-500 hover:bg-emerald-400 text-navy-900 font-bold text-sm px-5 py-3 rounded-2xl cursor-pointer transition-colors" onclick="openEnrollModal('')" type="button">
+  Build Your Future
+</button>
+</div>
+</div>
+</section>
+
+<section class="py-16 sm:py-24 bg-cream" id="test">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto space-y-2 mb-10">
+<span class="inline-block bg-skysoft-200 text-navy-900 text-xs font-extrabold px-3 py-1 rounded-full">Quick Level Check</span>
+<div class="bilingual-stack items-center">
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900">Test Your English</h2>
+<p class="text-sm sm:text-base text-navy-900/75">
+  6 quick questions (one for each level from 1AC to 2ème Bac). Each answer gives instant feedback.
+</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs sm:text-sm text-navy-900/75">
+  6 أسئلة خفيفة (سؤال لكل مستوى). غادي يطلع ليك الجواب واش صحيح ولا خطأ بمجرد ما تورك عليه.
+</p>
+</div>
+</div>
+<div class="bg-white rounded-[2rem] p-6 sm:p-8 border border-navy-900/10 shadow-soft space-y-6" id="quiz-container">
+<div class="space-y-6" id="quiz-questions"></div>
+<button class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-4 rounded-2xl cursor-pointer transition-all" id="quiz-submit-btn" onclick="submitQuiz()" type="button">See My Final Message</button>
+<div class="hidden p-6 rounded-2xl bg-honey-100 border border-honey-400 text-navy-900 space-y-3" id="quiz-result">
+<h3 class="font-display font-extrabold text-2xl" id="quiz-score-title"></h3>
+<div class="bilingual-stack">
+<p class="text-sm sm:text-base font-medium" id="quiz-motivation-en"></p>
+<p dir="rtl" lang="ary" class="ar-line text-sm font-medium opacity-90" id="quiz-motivation-ar"></p>
+</div>
+<button class="inline-flex items-center justify-center bg-white hover:bg-cream text-navy-900 font-bold text-sm px-4 py-2 rounded-xl border border-navy-900/15 cursor-pointer transition-colors" onclick="resetQuiz()" type="button">Reset Quiz / إعادة المحاولة</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-16 sm:py-20 bg-white border-y border-navy-900/10" id="how-it-works">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto space-y-2 mb-10">
+<div class="bilingual-stack items-center">
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900">How Our Online Classes Work</h2>
+<p dir="rtl" lang="ary" class="ar-line text-sm sm:text-base text-navy-900/75">كيفاش كيدوزو الحصص ديالنا خطوة بخطوة</p>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="p-6 rounded-2xl bg-cream border border-navy-900/10 space-y-2">
+<span class="font-display font-extrabold text-2xl text-navy-900">1</span>
+<h3 class="font-bold text-navy-900">Choose Your Level</h3>
+<div class="bilingual-stack">
+<p class="text-sm text-navy-900/75">Pick your school grade from 1AC to 2ème Bac under our 99 DHS/month plan.</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/75">ختار المستوى ديالك فالعرض الموحد ديال 99 درهم.</p>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-cream border border-navy-900/10 space-y-2">
+<span class="font-display font-extrabold text-2xl text-skysoft-500">2</span>
+<h3 class="font-bold text-navy-900">Send a Message</h3>
+<div class="bilingual-stack">
+<p class="text-sm text-navy-900/75">Message Teacher Bouchra on WhatsApp to confirm your seat before the group is full.</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/75">صيفط ليا ميساج فـ واتساب.</p>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-cream border border-navy-900/10 space-y-2">
+<span class="font-display font-extrabold text-2xl text-roseaccent-500">3</span>
+<h3 class="font-bold text-navy-900">Attend & Take Notes</h3>
+<div class="bilingual-stack">
+<p class="text-sm text-navy-900/75">Join your live online lessons and review with clear PDF summaries.</p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/75">احضر للدروس أونلاين وراجع بملخصات PDF.</p>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-honey-100 border border-honey-400 space-y-2">
+<span class="font-display font-extrabold text-2xl text-navy-900">4</span>
+<h3 class="font-bold text-navy-900">Payment After We Start</h3>
+<div class="bilingual-stack">
+<p class="text-sm text-navy-900/85">Payment happens only <strong>after</strong> your registration is confirmed and <strong>after we begin our classes.</strong></p>
+<p dir="rtl" lang="ary" class="ar-line text-xs text-navy-900/80">الأداء كيكون بعدما يتأكد التسجيل ديالك</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-16 sm:py-20 bg-cream" id="faq">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto space-y-2 mb-10">
+<div class="bilingual-stack items-center">
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900">Frequently Asked Questions</h2>
+<p dir="rtl" lang="ary" class="ar-line text-sm sm:text-base text-navy-900/75">أسئلة شائعة للتلاميذ والوالدين</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="bg-white rounded-2xl p-6 border border-navy-900/10 shadow-soft bilingual-stack">
+<h3 class="font-display font-bold text-navy-900 text-base">Is 99 DHS/month the same for all levels?</h3>
+<p dir="rtl" lang="ary" class="ar-line text-sm text-navy-900/80">إيه، 99 درهم فالشهر ثمن موحد لجميع المستويات من 1AC حتى لـ 2ème Bac.</p>
+</div>
+<div class="bg-white rounded-2xl p-6 border border-navy-900/10 shadow-soft bilingual-stack">
+<h3 class="font-display font-bold text-navy-900 text-base">When do I pay?</h3>
+<p dir="rtl" lang="ary" class="ar-line text-sm text-navy-900/80">الأداء كيكون بعدما يتأكد التسجيل ديالك</p>
+</div>
+<div class="bg-white rounded-2xl p-6 border border-navy-900/10 shadow-soft bilingual-stack">
+<h3 class="font-display font-bold text-navy-900 text-base">How are lessons shared if I need to review?</h3>
+<p dir="rtl" lang="ary" class="ar-line text-sm text-navy-900/80">ملخصات PDF كيبقاو متوفرين باش تراجع الدروس والتمارين فينما بغيتي.</p>
+</div>
+<div class="bg-white rounded-2xl p-6 border border-navy-900/10 shadow-soft bilingual-stack">
+<h3 class="font-display font-bold text-navy-900 text-base">Can I ask questions outside live classes?</h3>
+<p dir="rtl" lang="ary" class="ar-line text-sm text-navy-900/80">إيه، إلا كان عندك شي مشكل فشي درس سول الأستاذة بشرى؛ كنشرحو بالضبط وكنمشيو معاك خطوة بخطوة.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-16 sm:py-20 bg-navy-900 text-white" id="contact">
+<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
+<span class="inline-block px-4 py-1 rounded-full bg-skysoft-500/20 text-skysoft-200 border border-skysoft-400/30 text-xs font-extrabold uppercase tracking-wider">Direct Contact</span>
+<div class="bilingual-stack items-center">
+<h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white">Contact Teacher Bouchra</h2>
+<p dir="rtl" lang="ary" class="ar-line text-sm sm:text-base text-skysoft-200">تواصل مع الأستاذة بشرى عبر واتساب</p>
+</div>
+<p class="text-skysoft-200/85 text-sm sm:text-base">Reach out directly on WhatsApp to ask a question or save your seat.</p>
+</div>
+<div class="bg-navy-800 rounded-3xl p-6 sm:p-8 border border-emerald-400/30 shadow-card flex flex-col justify-between space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-2xl bg-emerald-500 text-white flex items-center justify-center shrink-0 shadow-md">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.08.14-1.18-.06-.1-.23-.16-.48-.29z"></path></svg>
+</div>
+<div>
+<span class="text-xs font-bold uppercase tracking-wider text-emerald-300">WhatsApp Direct</span>
+<h3 class="font-display font-extrabold text-xl text-white mt-0.5">0773368525</h3>
+<p class="text-xs text-skysoft-200/80 mt-1">International format: +212 773-368525</p>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-3">
+<a class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-navy-900 font-bold text-sm py-3 px-4 rounded-xl transition-colors text-center" href="https://wa.me/212773368525?text=Salam%20Teacher%20Bouchra!%20I%20would%20like%20to%20join%20Bouchra's%20English%20Academy." rel="noopener noreferrer" target="_blank">
+<span>Message on WhatsApp</span>
+</a>
+<button class="inline-flex items-center justify-center gap-1.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-sm py-3 px-4 rounded-xl transition-colors cursor-pointer" onclick="copyDirectText('0773368525', 'wa-copy-badge')" type="button">
+<span id="wa-copy-badge">Copy Number</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="bg-navy-900 text-white py-12 border-t border-white/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="text-center md:text-left space-y-1">
+<span class="font-display font-extrabold text-xl tracking-wide text-white block">BOUCHRA’S ENGLISH ACADEMY</span>
+<span class="text-xs text-skysoft-200 block">Online English Support for Moroccan Collège and Lycée Students</span>
+<span class="text-xs text-white/80 block pt-1">
+  WhatsApp: <a class="underline hover:text-honey-400" href="https://wa.me/212773368525" rel="noopener noreferrer" target="_blank">0773368525</a>
+</span>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-3">
+<a class="bg-emerald-500 hover:bg-emerald-400 text-navy-900 font-bold text-sm px-5 py-3 rounded-full shadow-md transition-all" href="https://wa.me/212773368525" rel="noopener noreferrer" target="_blank">WhatsApp: 0773368525</a>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-white/10 text-center text-xs text-white/60">
+  Copyright <span id="year">2026</span> Bouchra’s English Academy.
+</div>
+</div>
+</footer>
+
+<div class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-900/70 backdrop-blur-sm" id="enroll-modal" role="dialog">
+<div class="bg-white rounded-[2rem] max-w-lg w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+<button aria-label="Close modal" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-cream text-navy-900 font-bold cursor-pointer" onclick="closeEnrollModal()" type="button"><span aria-hidden="true">X</span></button>
+<h3 class="font-display font-extrabold text-2xl text-navy-900 mb-1">Reserve Your Spot</h3>
+<div class="mb-4 space-y-2">
+<p class="text-xs text-navy-900/75">99 DHS/month for all levels. Payment starts after registration is confirmed.</p>
+<div dir="rtl" lang="ary" class="ar-line text-xs font-extrabold text-navy-900 bg-roseaccent-100 border-2 border-roseaccent-500 px-3.5 py-2.5 rounded-xl text-center">
+  المقاعد محدودة بزاف فكل مستوى! عمر الفورم دابا باش تحجز بلاصتك قبل ما يعمر الفوج.
+</div>
+</div>
+<form class="space-y-4" id="enroll-form" onsubmit="generateEnrollmentMessage(event)">
+<input class="w-full px-4 py-3 rounded-xl bg-cream border border-navy-900/15 text-sm" id="student-name" placeholder="Student Full Name" required type="text"/>
+<select class="w-full px-4 py-3 rounded-xl bg-cream border border-navy-900/15 text-sm" id="student-level">
+<option value="1AC (7ème Collège)">1AC (7ème Collège)</option>
+<option value="2AC (8ème Collège)">2AC (8ème Collège)</option>
+<option value="3AC (9ème Collège)">3AC (9ème Collège)</option>
+<option value="Tronc Commun (Lycée)">Tronc Commun (Lycée)</option>
+<option value="1ère Bac (Lycée)">1ère Bac (Lycée)</option>
+<option selected value="2ème Bac (National Exam Prep)">2ème Bac (National Exam Prep)</option>
+</select>
+<input class="w-full px-4 py-3 rounded-xl bg-cream border border-navy-900/15 text-sm" id="student-city" placeholder="City" required type="text"/>
+<textarea class="w-full px-4 py-3 rounded-xl bg-cream border border-navy-900/15 text-sm" id="student-goal" placeholder="Your main goal you want to achieve in this academy (e.g., pass my Bac exam, improve grammar, speak better...)" required rows="2"></textarea>
+<button class="w-full bg-navy-900 text-white font-bold py-3.5 rounded-xl cursor-pointer" type="submit">Generate WhatsApp Message</button>
+</form>
+<div class="hidden mt-4 p-4 rounded-xl bg-cream border border-navy-900/10 space-y-3" id="dm-output">
+<pre class="text-xs whitespace-pre-wrap font-sans" id="dm-preview"></pre>
+<p class="text-[11px] text-navy-900/75" dir="rtl" lang="ary">إلا ما تفتحش WhatsApp تلقائياً، ورك على Copy Message وصيفطها لـ 0773368525.</p>
+<div class="flex flex-wrap items-center gap-2.5">
+<a class="inline-block bg-emerald-500 hover:bg-emerald-400 text-navy-900 font-bold text-sm px-4 py-2 rounded-lg transition-colors" id="dm-wa-link" target="_blank" rel="noopener noreferrer">Send on WhatsApp</a>
+<button class="inline-block bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm px-4 py-2 rounded-lg cursor-pointer transition-colors" id="dm-copy-btn" onclick="copyEnrollmentMessage()" type="button">Copy Message</button>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  }
+
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  function filterLevels(cycle) {
+    document.querySelectorAll('.level-tab').forEach(btn => {
+      const active = btn.dataset.filter === cycle;
+      btn.classList.toggle('bg-navy-900', active);
+      btn.classList.toggle('text-white', active);
+      btn.classList.toggle('shadow-sm', active);
+      btn.classList.toggle('active-tab', active);
+      btn.classList.toggle('bg-white', !active);
+      btn.classList.toggle('text-navy-900', !active);
+      btn.classList.toggle('border', !active);
+      btn.classList.toggle('border-navy-900/15', !active);
+      btn.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    document.querySelectorAll('.level-card').forEach(card => {
+      card.style.display = (cycle === 'all' || card.dataset.cycle === cycle) ? '' : 'none';
+    });
+  }
+
+  function openEnrollModal(level) {
+    const modal = document.getElementById('enroll-modal');
+    const selectLevel = document.getElementById('student-level');
+    if (level && selectLevel) selectLevel.value = level;
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+  }
+
+  function closeEnrollModal() {
+    const modal = document.getElementById('enroll-modal');
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+  }
+
+  const enrollModalEl = document.getElementById('enroll-modal');
+  if (enrollModalEl) {
+    enrollModalEl.addEventListener('click', (e) => {
+      if (e.target === enrollModalEl) closeEnrollModal();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && enrollModalEl && !enrollModalEl.classList.contains('hidden')) {
+      closeEnrollModal();
+    }
+  });
+
+  function copyEnrollmentMessage() {
+    const preview = document.getElementById('dm-preview');
+    const btn = document.getElementById('dm-copy-btn');
+    if (!preview || !preview.textContent) return;
+    navigator.clipboard.writeText(preview.textContent).then(() => {
+      if (!btn) return;
+      const prev = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = prev; }, 1600);
+    });
+  }
+
+  function generateEnrollmentMessage(e) {
+    e.preventDefault();
+    const name = document.getElementById('student-name').value.trim();
+    const level = document.getElementById('student-level').value;
+    const city = document.getElementById('student-city').value.trim();
+    const goal = document.getElementById('student-goal').value.trim();
+    const msg = `Salam Teacher Bouchra, I want to enroll in Bouchra's English Academy (99 DHS/month).\nName: ${name}\nLevel: ${level}\nCity: ${city}\nMain Goal: ${goal}`;
+    document.getElementById('dm-preview').textContent = msg;
+    document.getElementById('dm-wa-link').href = `https://wa.me/212773368525?text=${encodeURIComponent(msg)}`;
+    document.getElementById('dm-output').classList.remove('hidden');
+  }
+
+  function copyDirectText(value, badgeId) {
+    navigator.clipboard.writeText(value).then(() => {
+      const badge = document.getElementById(badgeId);
+      if (!badge) return;
+      const prev = badge.textContent;
+      badge.textContent = 'Copied!';
+      setTimeout(() => { badge.textContent = prev; }, 1600);
+    });
+  }
+
+  const quizData = [
+    {
+      level: '1AC (7ème)',
+      q: 'She (.....) a student.',
+      options: ['am', 'is', 'are'],
+      answer: 1,
+      ok: 'ناري على انطلاقة! 10/10: "She is" جات فبلاصتها بحال كاس أتاي بالنعناع. كمّل هاكاك، راك غادي طيارة.',
+      tryMsg: 'خطأ، ولكن هانية ما كاين باس. حتى لي كيديرو الإنجليزي يومياً كيغلطو فـ to be. عقل غير بلي "She" كتبغي "is"، مرة جاية غادي تجيبها لاصقة.'
+    },
+    {
+      level: '2AC (8ème)',
+      q: 'Yesterday, I (.....) football with my friends.',
+      options: ['play', 'played', 'playing'],
+      answer: 1,
+      ok: 'واعر بزاف! آلة الزمن خدمات عندك مزيان، "Yesterday" كتعني الماضي (played). بحال شي ميسي فـ Grammar.',
+      tryMsg: 'قريبة، ولكن الكرة ضربات العارضة. ماشي مشكل هادشي كيطرا، ملي كتشوف "Yesterday" راك فـ الماضي، يعني خاصنا "played". ديرها فبالك.'
+    },
+    {
+      level: '3AC (9ème)',
+      q: 'They (.....) finished their homework yet.',
+      options: ['haven’t', 'hasn’t', 'didn’t'],
+      answer: 0,
+      ok: 'بوم! ناضي بزاف، "They haven’t" مع "yet" كتبيّن بلي راك فاهم اللعب وموجد راسك للجهوي.',
+      tryMsg: 'أويلي على هاد "yet" اللي كتغدر. خطأ خفيف ماشي مشكل، كلنا كندقو فهاد الفخ فالأول. مع "They" و "yet" كنستعملو "haven’t".'
+    },
+    {
+      level: 'Tronc Commun',
+      q: 'If it rains tomorrow, we (.....) at home.',
+      options: ['stay', 'will stay', 'stayed'],
+      answer: 1,
+      ok: 'يا سلام! توقع فمحلو، "will stay" بلا ما تفزك بالشتا. راك ضابط الـ First Conditional.',
+      tryMsg: 'خطأ ولكن بضحكة: بحال إلا خرجتي بلا مظلة. ماشي مشكل، هادشي عادي. فـ First Conditional مع "If + present" ديما كيجي "will + verb".'
+    },
+    {
+      level: '1ère Bac',
+      q: 'You (.....) wear a helmet when riding a motorbike.',
+      options: ['must', 'mustn’t', 'can’t'],
+      answer: 0,
+      ok: 'سلامة أولاً وجواب ذكي! "must" للواجب، لا البوليسي لا الإنجليزي ما يقدرو يقولو ليك والو.',
+      tryMsg: 'لا لا الكاسك ضروري، خطأ ولكن هانية. حتى أنا كون نسيت الكاسك كون هضرت. ملي كنهضرو على شي حاجة واجبة كنستعملو "must".'
+    },
+    {
+      level: '2ème Bac',
+      q: 'The book (.....) by a Moroccan writer last year.',
+      options: ['wrote', 'was written', 'is writing'],
+      answer: 1,
+      ok: 'ختامها مسك! Passive Voice فالقمة، بحال شي تلميذ واجد يمشي يدوز الوطني وهو كيضحك.',
+      tryMsg: 'خطأ، ولكن ما تخافش: الـ Passive Voice كيدوخ حتى الساتذة فالأول. المهم هنا هو "الكتاب" (تكتب = was written). دابا عقلتي عليها.'
+    }
+  ];
+
+  const quizContainer = document.getElementById('quiz-questions');
+  quizContainer.innerHTML = '';
+  quizData.forEach((item, idx) => {
+    const div = document.createElement('div');
+    div.className = 'p-5 sm:p-6 rounded-3xl bg-cream border-2 border-navy-900/10 space-y-3.5 transition-all shadow-sm';
+    div.id = `q-card-${idx}`;
+    div.innerHTML = `
+      <div class="flex items-center justify-between gap-2 pb-2 border-b border-navy-900/10">
+        <span class="inline-flex items-center gap-1.5 bg-skysoft-100 text-navy-900 border border-skysoft-400/50 text-xs font-extrabold px-3 py-1 rounded-full">${item.level}</span>
+        <span class="text-xs font-bold text-navy-900/60" id="q-badge-${idx}">سؤال ${idx + 1} / 6</span>
+      </div>
+      <p class="font-display font-extrabold text-navy-900 text-base sm:text-lg pt-1">${idx + 1}. ${item.q}</p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">
+        ${item.options.map((opt, oIdx) => `
+          <label id="opt-${idx}-${oIdx}" class="flex items-center gap-2.5 bg-white px-4 py-3 rounded-2xl border-2 border-navy-900/10 text-sm font-bold text-navy-900 cursor-pointer hover:bg-skysoft-100 hover:border-skysoft-400 transition-all">
+            <input type="radio" name="q${idx}" value="${oIdx}" class="accent-navy-900 w-4 h-4 shrink-0" onchange="showQuestionFeedback(${idx}, ${oIdx})"/>
+            <span>${opt}</span>
+          </label>
+        `).join('')}
+      </div>
+      <div id="feedback-${idx}" dir="rtl" lang="ary" class="hidden text-xs sm:text-sm font-bold px-4 py-3 rounded-2xl border-2 leading-relaxed"></div>
+    `;
+    quizContainer.appendChild(div);
+  });
+
+  function showQuestionFeedback(idx, chosenIdx) {
+    const cardEl = document.getElementById(`q-card-${idx}`);
+    const feedbackEl = document.getElementById(`feedback-${idx}`);
+    const badgeEl = document.getElementById(`q-badge-${idx}`);
+    if (!feedbackEl) return;
+    const item = quizData[idx];
+    const isCorrect = chosenIdx === item.answer;
+
+    item.options.forEach((_, oIdx) => {
+      const optLabel = document.getElementById(`opt-${idx}-${oIdx}`);
+      if (optLabel) {
+        optLabel.className = 'flex items-center gap-2.5 bg-white px-4 py-3 rounded-2xl border-2 border-navy-900/10 text-sm font-bold text-navy-900 cursor-pointer hover:bg-skysoft-100 hover:border-skysoft-400 transition-all';
+      }
+    });
+
+    const chosenLabel = document.getElementById(`opt-${idx}-${chosenIdx}`);
+    const correctLabel = document.getElementById(`opt-${idx}-${item.answer}`);
+
+    feedbackEl.classList.remove('hidden', 'text-emerald-900', 'bg-emerald-50', 'border-emerald-400', 'text-rose-900', 'bg-roseaccent-100', 'border-roseaccent-500');
+    if (cardEl) cardEl.classList.remove('border-navy-900/10', 'border-emerald-400', 'border-roseaccent-400');
+
+    if (isCorrect) {
+      feedbackEl.classList.add('text-emerald-900', 'bg-emerald-50', 'border-emerald-400');
+      feedbackEl.textContent = 'صحيح: ' + item.ok;
+      if (cardEl) cardEl.classList.add('border-emerald-400');
+      if (chosenLabel) chosenLabel.className = 'flex items-center gap-2.5 bg-emerald-100 px-4 py-3 rounded-2xl border-2 border-emerald-500 text-sm font-extrabold text-emerald-900 cursor-pointer transition-all';
+      if (badgeEl) {
+        badgeEl.textContent = 'صحيح';
+        badgeEl.className = 'text-xs font-extrabold text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full';
+      }
+    } else {
+      feedbackEl.classList.add('text-rose-900', 'bg-roseaccent-100', 'border-roseaccent-500');
+      feedbackEl.textContent = item.tryMsg;
+      if (cardEl) cardEl.classList.add('border-roseaccent-400');
+      if (chosenLabel) chosenLabel.className = 'flex items-center gap-2.5 bg-roseaccent-100 px-4 py-3 rounded-2xl border-2 border-roseaccent-500 text-sm font-extrabold text-rose-900 cursor-pointer transition-all';
+      if (correctLabel) correctLabel.className = 'flex items-center gap-2.5 bg-emerald-50 px-4 py-3 rounded-2xl border-2 border-emerald-400 text-sm font-bold text-emerald-900 cursor-pointer transition-all';
+      if (badgeEl) {
+        badgeEl.textContent = 'خطأ';
+        badgeEl.className = 'text-xs font-extrabold text-rose-700 bg-roseaccent-100 px-2.5 py-0.5 rounded-full';
+      }
+    }
+  }
+
+  function submitQuiz() {
+    let score = 0;
+    let answered = 0;
+    quizData.forEach((item, idx) => {
+      const selected = document.querySelector(`input[name="q${idx}"]:checked`);
+      if (selected) {
+        answered++;
+        if (parseInt(selected.value, 10) === item.answer) score++;
+      }
+    });
+    if (answered < quizData.length) {
+      alert('جاوب على 6 أسئلة كاملة باش تشوف الرسالة النهائية.');
+      return;
+    }
+    const resultBox = document.getElementById('quiz-result');
+    document.getElementById('quiz-score-title').textContent = `Your Score: ${score} / ${quizData.length}`;
+    let enMsg = '';
+    let arMsg = '';
+    if (score >= 5) {
+      enMsg = 'Amazing job! You already have a strong base. Join us to polish your exam writing and aim for the top grade.';
+      arMsg = 'تبارك الله عليك! عندك أساس قوي بزاف. دخل معانا باش تتقن الكتابة وتجيب أعلى نقطة فالامتحان.';
+    } else if (score >= 3) {
+      enMsg = 'Good effort! You are on the right track. With a bit of practice and clear explanations, you will improve very fast.';
+      arMsg = 'مجهود زوين! نتا فطريق صحيح، ومع شوية ديال التمارين والشرح المبسط غادي تتحسن بسرعة كبيرة.';
+    } else {
+      enMsg = 'Do not worry at all! Everyone starts somewhere. You just need simple step-by-step lessons, and I am here to help you build your confidence.';
+      arMsg = 'ما تقلقش أبداً! كلشي كيبدا من الصفر. خاصك غير شرح بسيط خطوة بخطوة وأنا هنا باش نعاونك تبني ثقتك فالإنجليزية.';
+    }
+    document.getElementById('quiz-motivation-en').textContent = enMsg;
+    document.getElementById('quiz-motivation-ar').textContent = arMsg;
+    resultBox.classList.remove('hidden');
+  }
+
+  function resetQuiz() {
+    quizData.forEach((_, idx) => {
+      document.querySelectorAll(`input[name="q${idx}"]`).forEach(input => {
+        input.checked = false;
+      });
+      const fb = document.getElementById(`feedback-${idx}`);
+      if (fb) {
+        fb.textContent = '';
+        fb.classList.add('hidden');
+      }
+      const cardEl = document.getElementById(`q-card-${idx}`);
+      if (cardEl) {
+        cardEl.className = 'p-5 sm:p-6 rounded-3xl bg-cream border-2 border-navy-900/10 space-y-3.5 transition-all shadow-sm';
+      }
+      quizData[idx].options.forEach((_, oIdx) => {
+        const optLabel = document.getElementById(`opt-${idx}-${oIdx}`);
+        if (optLabel) {
+          optLabel.className = 'flex items-center gap-2.5 bg-white px-4 py-3 rounded-2xl border-2 border-navy-900/10 text-sm font-bold text-navy-900 cursor-pointer hover:bg-skysoft-100 hover:border-skysoft-400 transition-all';
+        }
+      });
+      const badgeEl = document.getElementById(`q-badge-${idx}`);
+      if (badgeEl) {
+        badgeEl.textContent = `سؤال ${idx + 1} / 6`;
+        badgeEl.className = 'text-xs font-bold text-navy-900/60';
+      }
+    });
+    const resultBox = document.getElementById('quiz-result');
+    if (resultBox) resultBox.classList.add('hidden');
+  }
+</script>
+</body>
+</html>
